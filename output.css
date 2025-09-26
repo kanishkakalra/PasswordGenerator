@@ -7,6 +7,14 @@
       "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
+    --spacing: 0.25rem;
+    --text-3xl: 1.875rem;
+    --text-3xl--line-height: calc(2.25 / 1.875);
+    --text-4xl: 2.25rem;
+    --text-4xl--line-height: calc(2.5 / 2.25);
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --radius-lg: 0.5rem;
     --default-font-family: var(--font-sans);
     --default-mono-font-family: var(--font-mono);
   }
@@ -178,21 +186,123 @@
       max-width: 96rem;
     }
   }
+  .m-\[12\%\] {
+    margin: 12%;
+  }
+  .m-\[12\] {
+    margin: 12;
+  }
+  .mt-6 {
+    margin-top: calc(var(--spacing) * 6);
+  }
+  .mt-\[50px\] {
+    margin-top: 50px;
+  }
+  .mr-\[10px\] {
+    margin-right: 10px;
+  }
+  .mb-6 {
+    margin-bottom: calc(var(--spacing) * 6);
+  }
+  .mb-\[30px\] {
+    margin-bottom: 30px;
+  }
   .box-border {
     box-sizing: border-box;
+  }
+  .flex {
+    display: flex;
   }
   .table {
     display: table;
   }
+  .w-\[28px\] {
+    width: 28px;
+  }
+  .w-\[30px\] {
+    width: 30px;
+  }
+  .w-\[90\%\] {
+    width: 90%;
+  }
+  .w-full {
+    width: 100%;
+  }
+  .max-w-\[700\] {
+    max-width: 700;
+  }
+  .max-w-\[700px\] {
+    max-width: 700px;
+  }
   .border-collapse {
     border-collapse: collapse;
+  }
+  .cursor-pointer {
+    cursor: pointer;
   }
   .resize {
     resize: both;
   }
+  .items-center {
+    align-items: center;
+  }
+  .justify-between {
+    justify-content: space-between;
+  }
+  .justify-center {
+    justify-content: center;
+  }
+  .rounded {
+    border-radius: 0.25rem;
+  }
+  .rounded-\[5px\] {
+    border-radius: 5px;
+  }
+  .rounded-lg {
+    border-radius: var(--radius-lg);
+  }
+  .rounded-b-lg {
+    border-bottom-right-radius: var(--radius-lg);
+    border-bottom-left-radius: var(--radius-lg);
+  }
   .border {
     border-style: var(--tw-border-style);
     border-width: 1px;
+  }
+  .border-0 {
+    border-style: var(--tw-border-style);
+    border-width: 0px;
+  }
+  .border-b {
+    border-bottom-style: var(--tw-border-style);
+    border-bottom-width: 1px;
+  }
+  .border-b-2 {
+    border-bottom-style: var(--tw-border-style);
+    border-bottom-width: 2px;
+  }
+  .border-b-4 {
+    border-bottom-style: var(--tw-border-style);
+    border-bottom-width: 4px;
+  }
+  .border-none {
+    --tw-border-style: none;
+    border-style: none;
+  }
+  .border-b-\[\#019\] {
+    border-bottom-color: #019;
+  }
+  .border-b-\[\#019f55\] {
+    border-bottom-color: #019f55;
+  }
+  .border-b-\[\#\] {
+    border-bottom-color: #;
+  }
+  .bg-\[\#019\] {
+    background-color: #019;
+  }
+  .bg-\[\#019f55\] {
+    background-color: #019f55;
   }
   .bg-\[\#00233\] {
     background-color: #00233;
@@ -202,6 +312,94 @@
   }
   .bg-\[\#\] {
     background-color: #;
+  }
+  .bg-\[\#fff\] {
+    background-color: #fff;
+  }
+  .bg-transparent {
+    background-color: transparent;
+  }
+  .p-4 {
+    padding: calc(var(--spacing) * 4);
+  }
+  .px-\[2\] {
+    padding-inline: 2;
+  }
+  .px-\[25px\] {
+    padding-inline: 25px;
+  }
+  .px-\[26\] {
+    padding-inline: 26;
+  }
+  .px-\[26px\] {
+    padding-inline: 26px;
+  }
+  .py-\[16\] {
+    padding-block: 16;
+  }
+  .py-\[16px\] {
+    padding-block: 16px;
+  }
+  .py-\[25px\] {
+    padding-block: 25px;
+  }
+  .py-\[26px\] {
+    padding-block: 26px;
+  }
+  .text-3xl {
+    font-size: var(--text-3xl);
+    line-height: var(--tw-leading, var(--text-3xl--line-height));
+  }
+  .text-4xl {
+    font-size: var(--text-4xl);
+    line-height: var(--tw-leading, var(--text-4xl--line-height));
+  }
+  .text-\[20px\] {
+    font-size: 20px;
+  }
+  .text-\[22px\] {
+    font-size: 22px;
+  }
+  .text-\[24px\] {
+    font-size: 24px;
+  }
+  .text-\[222px\] {
+    font-size: 222px;
+  }
+  .font-\[22\] {
+    --tw-font-weight: 22;
+    font-weight: 22;
+  }
+  .font-\[22px\] {
+    --tw-font-weight: 22px;
+    font-weight: 22px;
+  }
+  .font-\[300px\] {
+    --tw-font-weight: 300px;
+    font-weight: 300px;
+  }
+  .font-bold {
+    --tw-font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-bold);
+  }
+  .font-semibold {
+    --tw-font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-semibold);
+  }
+  .text-\[\#000\] {
+    color: #000;
+  }
+  .text-\[\#019\] {
+    color: #019;
+  }
+  .text-\[\#019f55\] {
+    color: #019f55;
+  }
+  .text-\[\#333\] {
+    color: #333;
+  }
+  .text-\[\#\] {
+    color: #;
   }
   .text-\[\#fff\] {
     color: #fff;
@@ -213,11 +411,23 @@
     outline-style: var(--tw-outline-style);
     outline-width: 1px;
   }
+  .outline-0 {
+    outline-style: var(--tw-outline-style);
+    outline-width: 0px;
+  }
+  .outline-none {
+    --tw-outline-style: none;
+    outline-style: none;
+  }
 }
 @property --tw-border-style {
   syntax: "*";
   inherits: false;
   initial-value: solid;
+}
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false;
 }
 @property --tw-outline-style {
   syntax: "*";
@@ -228,6 +438,7 @@
   @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
     *, ::before, ::after, ::backdrop {
       --tw-border-style: solid;
+      --tw-font-weight: initial;
       --tw-outline-style: solid;
     }
   }

@@ -7,12 +7,13 @@
   <link rel="stylesheet" href="output.css">
 </head>
 <body class="box-border bg-[#002339] text-[#fff]">
-  <div class="container">
-    <h1>Generate a <br> Random Password </h1>
-    <div class="display">
-      <input type="text" id="password" placeholder="password">
-      <img src="images/copy.png" alt="copy">
+  <div class="container m-[12%] w-[90%] max-w-[700px]">
+    <h1 class="font-bold text-4xl">Generate a <br> <span class="text-[#019f55] border-b-4 border-b-[#019f55]"> Random Password </span> </h1>
+    <div class="display flex justify-between items-center bg-[#fff]  w-full mt-[50px] mb-[30px] text-[#333] py-[26px] px-[25px] rounded-[5px]">
+      <input type="text" id="password" placeholder="password" class="border-none outline-none text-[24px]">
+      <img src="images/copy.png" class="w-[30px] cursor-pointer" alt="copy">
     </div>
+    <button class="border-0 outline-0 bg-[#019f55] text-[#fff] font-[300px]  text-[22px]  flex items-center justify-center py-[16px] px-[26px] rounded-[5px] cursor-pointer"> <img src="images/generate.png" alt="" class="w-[28px] mr-[10px]">Generate Password</button>
   </div>
 </body>
 </html>
